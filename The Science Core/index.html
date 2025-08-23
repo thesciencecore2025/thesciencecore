@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Science Core</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #2b1055;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 1.8rem;
+    }
+    header h1 span {
+      color: #ffcc00;
+    }
+    nav {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 0.75rem 1.2rem;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background-color: #ffcc00;
+      color: #2b1055;
+      border-radius: 5px;
+    }
+    .search-lang {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+    .search-lang input[type="text"] {
+      padding: 0.6rem;
+      border-radius: 4px;
+      border: none;
+      font-size: 1.1rem;
+      width: 200px;
+    }
+    .search-lang select {
+      padding: 0.6rem;
+      border-radius: 4px;
+      border: none;
+      font-size: 1.1rem;
+      cursor: pointer;
+      background: white;
+      color: #2b1055;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1643780668909-580822430155?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
+      height: 60vh;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      padding: 2rem;
+      color: white;
+    }
+    .hero-text {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 1.5rem;
+      border-left: 5px solid #ffcc00;
+      max-width: 400px;
+      font-size: 1.1rem;
+    }
+    .tagline {
+      font-style: italic;
+      font-size: 1.2rem;
+      color: #555;
+      text-align: center;
+      margin: 1rem 0;
+    }
+    .blogs {
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .blog-post {
+      background: white;
+      padding: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .blog-post:hover {
+      transform: scale(1.02);
+      border-color: #2b1055;
+    }
+    .blog-post h3 {
+      color: #2b1055;
+      margin-bottom: 0.5rem;
+    }
+    .info-section {
+      padding: 2rem;
+      background-color: #eee;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    footer {
+      background: #2b1055;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><span>The Science Core</span></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#login">Login/Sign Up</a>
+    </nav>
+    <div class="search-lang">
+      <input type="text" placeholder="Search 🔍" />
+      <select>
+        <option>🇺🇸 EN</option>
+        <option>🇵🇭 PH</option>
+      </select>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p>👋 Hello science enthusiasts and welcome to <strong>The Science Core</strong>! 🌟<br />
+        Your Daily Dose of Discovery. 🔬🧪✨<br /><br />
+        Explore the exciting world of science with fun facts, cool experiments, and amazing discoveries.
+        Whether it's space, nature, or technology, there's something new to learn every day.
+        Let’s discover together!
+      </p>
+    </div>
+  </section>
+
+  <p class="tagline">"Welcome to The Science Core💡Your Daily Dose of Scientific Discovery." 🧬</p>
+
+  <section class="blogs">
+    <div class="blog-post">
+      <h3><a href="page1.html" style="text-decoration:none; color:#2b1055;">The Power of CRISPR 🧬 Editing Life at the Genetic Level</a></h3>
+      <p>CRISPR is a revolutionary tool allowing scientists to edit DNA with precision. From treating genetic diseases to improving crops, CRISPR holds the key to reshaping biology as we know it.</p>
+    </div>
+    <div class="blog-post">
+      <h3><a href="page2.html" style="text-decoration:none; color:#2b1055;">Climate Change 🌍♻️ The Science Behind the Crisis</a></h3>
+      <p>Learn how greenhouse gases, rising temperatures, and scientific solutions shape our planet's climate. Understanding the science is crucial to saving our future.</p>
+    </div>
+    <div class="blog-post">
+      <h3><a href="page3.html" style="text-decoration:none; color:#2b1055;">The Human Brain 🧠 The Most Complex Organ in the Universe</a></h3>
+      <p>Explore the brain's 86 billion neurons, neuroplasticity, and emerging technologies that help us unlock the mysteries of human thought and emotion.</p>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <div id="about">
+      <h2>About Us 📚</h2>
+      <p>We are Senior High School students from Kidapawan City National High School, Philippines. This website was developed by Paul Christian Delos Reyes, Shane Lazarito, and Jayfryl Ogoy as part of our STEM B Empowerment Technology project. 🌟</p>
+    </div>
+    <div id="contact">
+      <h2>Contact Us 📬</h2>
+      <p>Email: thesciencecore@email.com</p>
+      <p>Phone: +63 982 545 6489</p>
+      <p>Socials: The Science Core</p>
+      <p>Facebook | Instagram | Twitter</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 All Rights Reserved | STEM B Empowerment Technology 💡
+  </footer>
+</body>
+</html>
